@@ -26,6 +26,7 @@ pip install pandas openpyxl
 
 ## 毕业要求查询
 访问[南京大学网上办事服务大厅](https://ehall.nju.edu.cn/ywtb-portal/official/index.html#/home/official_home)
+
 ![alt text](assets/graduation_requirement.jpg)
 
 ## 使用方法
