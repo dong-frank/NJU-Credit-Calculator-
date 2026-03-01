@@ -17,7 +17,7 @@ pip install pandas openpyxl
 ```
 
 ## 成绩单获取
-访问[南大本科生院教服平台](https://ehallapp.nju.edu.cn/jwapp/sys/cjcx/*default/index.do?amp_sec_version_=1#/cjcx)
+访问[南大本科生院教服平台](https://ehall.nju.edu.cn/portal/html/select_role.html?appId=7170579276974719)
 
 ![alt text](assets/grade_query_step1.jpg)
 

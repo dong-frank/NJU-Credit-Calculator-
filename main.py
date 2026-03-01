@@ -36,7 +36,7 @@ if __name__ == "__main__":
     # 定义命令行参数
     parser.add_argument("file_path", 
                         nargs='?', 
-                        default="/mnt/d/Frank/Downloads/全部成绩.xlsx",
+                        default="/Downloads/全部成绩.xlsx",
                         help="Excel成绩文件的路径")
     parser.add_argument("--total", type=float, default=DEFAULT_TOTAL_CREDITS, help=f"总学分要求 (默认: {DEFAULT_TOTAL_CREDITS})")
     parser.add_argument("--general", type=float, default=DEFAULT_GENERAL_CREDITS, help=f"通识通修学分要求 (默认: {DEFAULT_GENERAL_CREDITS})")
